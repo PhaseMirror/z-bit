@@ -1,5 +1,5 @@
 {
-  "name": "@lambda-proof/bitcoin-anchor",
+  "name": "@lambda-proof/z-bit",
   "version": "0.0.1",
   "private": true,
   "description": "Bitcoin Taproot anchor system for Lambda-Proof",
